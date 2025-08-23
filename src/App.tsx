@@ -192,7 +192,7 @@ function App() {
               <div className="video-player-header">
                 <h3>{selectedFile.name}</h3>
                 <button onClick={() => setSelectedFile(null)} className="close-button">
-                  ❌
+                  ❌😩
                 </button>
               </div>
               <video 
