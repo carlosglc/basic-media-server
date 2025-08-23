@@ -65,6 +65,8 @@ async function scanMediaDirectory(directory: string): Promise<MediaFile[]> {
             size: stats.size,
             createdAt: stats.birthtime
           };
+
+          
           
           mediaFiles.push(mediaFile);
         }
